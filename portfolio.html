@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Bako Bohimbo Yann Samir</title>
+    <style>
+        /* Reset basique */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family:Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+
+        nav {
+            background-color: #333;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 1rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #4a90e2;
+            border-radius: 4px;
+        }
+
+        section {
+            padding: 4rem 2rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #4a90e2;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .skills div {
+            background-color: #fff;
+            padding: 1rem 2rem;
+            margin: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            flex: 1 1 200px;
+            text-align: center;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background-color: #fff;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .project-card h3 {
+            margin-bottom: 1rem;
+            color: #333;
+        }
+
+        .project-card p {
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 4rem;
+        }
+
+        footer a {
+            color: #4a90e2;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        p{
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bako Bohimbo Yann Samir</h1>
+        <p>Software Enginearing year 2 student</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About me</a></li>
+            <li><a href="#skills">Competence</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about" class="about">
+        <h2>About me</h2>
+        <p>
+            Hello ! My name is Bako Bohimbo Yann Samir. I love programming and web development and have a great interest in data science. Using languages like C, JavaScript and python. I like to create and participates in new projects that can be innovative of new technologies.
+
+    <section id="skills" class="skills-section">
+        <h2>Competences</h2>
+        <div class="skills">
+            <div>
+                <h3>Frontend</h3>
+                <p>HTML, CSS, JavaScript, React</p>
+            </div>
+            <div>
+                <h3>Backend</h3>
+                <p>Node.js, Express.js, Prisma, MongoDB</p>
+            </div>
+            <div>
+                <h3>Others</h3>
+                <p>Git, GitHub, Tailwind, Jest, Python</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project-card">
+                <h3>Plancraft</h3>
+                <p>It is a collaborative prroject management app use to provide ease communication in the flow of a project in a team.</p>
+            </div>
+            <div class="project-card">
+                <h3>Clash</h3>
+                <p>A comparative site using Elo System to classify two images for the more popular.</p>
+            </div>
+            <div class="project-card">
+                <h3>ArtBow</h3>
+                <p>A selling Art galerie online providing ease interaction between Cameroonian artists and customers.</p>
+            </div>
+
+            <div class="project-card">
+                <h3><a style="text-decoration: none; color:#333" href="http://www.thinkmas.onrender.com">Thinkmas</a></h3>
+                <p>A chat app for broadcasting messages in one group with a knowledge based chatbot.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>BubbleUp</h3>
+                <p>A chat app for unicast, multicast and broadcast messages. Based on the same concept as thinkmas but a bit more complex.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p style="text-align:center;">You can contact me through my email account : <a href="yannsamir22@gmail.com">yannsamir22@gmail.com</a></p>
+    </section>
+
+    <footer>
+        &copy; 2025 Bako Bohimbo Yann Samir | <a href="https://github.com/Rimas" target="_blank">GitHub</a>
+    </footer>
+
+</body>
+</html>
